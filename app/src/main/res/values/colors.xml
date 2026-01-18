@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Blue palette -->
+    <color name="primary_blue">#1E88E5</color> <!-- medium blue -->
+    <color name="primary_blue_dark">#1565C0</color> <!-- darker shade for buttons -->
+    <color name="primary_blue_light">#BBDEFB</color> <!-- light blue accents -->
+    <color name="accent_blue">#42A5F5</color>
+</resources>

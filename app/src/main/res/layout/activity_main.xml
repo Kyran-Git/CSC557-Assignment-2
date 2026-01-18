@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btn_about"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About me" />
+
+    <Button
+        android:id="@+id/btn_hobbies"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hobbies" />
+
+    <Button
+        android:id="@+id/btn_skills"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Skills" />
+
+    <Button
+        android:id="@+id/btn_resume"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resume (local HTML)" />
+
+    <Button
+        android:id="@+id/btn_uitm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="UiTM Website (placeholder)" />
+
+    <Button
+        android:id="@+id/btn_istudent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="iStudent Portal (placeholder)" />
+
+</LinearLayout>

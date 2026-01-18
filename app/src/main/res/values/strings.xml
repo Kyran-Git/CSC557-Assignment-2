@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Indivi2</string>
+    <string name="istudent_title">iStudent Portal</string>
+    <string name="uitm_title">UiTM Website</string>
+    <string name="open_in_browser">Open in browser</string>
+
+    <!-- Navigation strings -->
+    <string name="back">Back</string>
+    <string name="forward">Forward</string>
+    <string name="refresh">Refresh</string>
+</resources>

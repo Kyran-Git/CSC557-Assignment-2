@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Resume — Sean Mikhail</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --accent:#333;
+            --muted:#777;
+            --bg:#fafafa;
+            --left-bg:#fff;
+            --line:#e6e6e6;
+            --primary:#111;
+        }
+        *{box-sizing:border-box}
+        html,body{height:100%}
+        body{
+            margin:0;
+            font-family:"Montserrat",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+            background:var(--bg);
+            color:var(--primary);
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            padding:32px;
+        }
+        .resume{
+            max-width:1000px;
+            margin:0 auto;
+            background:white;
+            box-shadow:0 6px 18px rgba(20,20,20,0.06);
+            display:grid;
+            grid-template-columns:300px 1fr;
+            gap:0;
+            min-height:640px;
+            overflow:hidden;
+        }
+        /* Left side */
+        aside{
+            padding:40px 28px;
+            background:var(--left-bg);
+            border-right:1px solid var(--line);
+        }
+        header{
+            padding:46px 32px;
+            text-align:center;
+            border-bottom:1px solid var(--line);
+        }
+        .name{
+            font-weight:800;
+            letter-spacing:4px;
+            font-size:28px;
+            margin:0;
+        }
+        .title{
+            margin:8px 0 0 0;
+            color:var(--muted);
+            font-weight:600;
+            letter-spacing:2px;
+            font-size:12px;
+        }
+        .section{
+            margin-top:28px;
+        }
+        .section h3{
+            font-size:12px;
+            letter-spacing:2px;
+            margin:0 0 12px 0;
+            color:var(--accent);
+        }
+        .contact a{ color:var(--primary); text-decoration:none; display:block; margin-bottom:6px;}
+        .muted{ color:var(--muted); font-size:13px; line-height:1.4; }
+        .skill-list, .info-list{ padding:0; margin:0; list-style:none; }
+        .skill-list li{ margin:6px 0; font-size:13px; color:var(--primary); }
+        /* Right column */
+        main{
+            padding:40px 48px;
+        }
+        .summary{
+            display:flex;
+            justify-content:space-between;
+            align-items:flex-start;
+            gap:16px;
+        }
+        .summary p{
+            margin:0;
+            color:var(--muted);
+            font-size:14px;
+            line-height:1.5;
+        }
+        .section-title{
+            font-size:14px;
+            font-weight:700;
+            margin-bottom:12px;
+            text-transform:uppercase;
+            letter-spacing:1px;
+        }
+        .job{
+            margin-bottom:18px;
+        }
+        .job .meta{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:12px;
+        }
+        .job .role{
+            font-weight:700;
+            margin:6px 0 2px 0;
+        }
+        .job .company{ color:var(--muted); font-size:13px; }
+        .job ul{ margin:8px 0 0 18px; color:var(--muted); padding:0; }
+        .job li{ margin-bottom:6px; font-size:13px; }
+        /* for the small screens, just in case */
+        @media (max-width:800px){
+            .resume{ grid-template-columns:1fr; }
+            aside{ border-right:0; border-bottom:1px solid var(--line); }
+            header{ text-align:left; padding-left:28px; }
+        }
+    </style>
+</head>
+<body>
+<div class="resume" role="document">
+    <aside>
+        <header>
+            <h1 class="name">SEAN MIKHAIL</h1>
+            <div class="title">CS STUDENT</div>
+        </header>
+
+        <section class="section contact">
+            <h3>CONTACT</h3>
+            <div class="muted">
+                <a href="mailto:jwatson@gmail.com">2025159049@student.uitm.edu.my</a>
+                <div>+6012-235 0853</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h3>EDUCATION</h3>
+            <div class="muted">
+                <strong>Degree, Multimedia Computing</strong><br>
+                UiTM Shah Alam<br>
+                2025 - 2027
+            </div>
+        </section>
+
+        <section class="section">
+            <h3>SKILLS</h3>
+            <ul class="skill-list">
+                <li>Full Stack Dev</li>
+                <li>Game Development</li>
+                <li>3D Modeling</li>
+                <li>Windows App Developer</li>
+                <li>Multilingual</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h3>INTERESTS</h3>
+            <div class="muted" style="font-size:13px;">
+                Traveling, Cooking, Reading, Gaming, Technology
+            </div>
+        </section>
+    </aside>
+
+    <main>
+        <section class="summary">
+            <div style="flex:1">
+                <div class="section-title">CS Multimedia Student</div>
+                <p>
+                    Motivated computer science student balancing theory and hands-on practice. Experienced in building web and desktop applications, collaborating on team projects, and rapidly learning new technologies. Passionate about problem-solving, user-centered design, and applying computing to real-world challenges.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" style="margin-top:22px;">
+            <div class="section-title">Professional Experience</div>
+
+            <div class="job">
+                <div class="meta">
+                    <div>
+                        <div class="role">Developer Intern</div>
+                        <div class="company">NSS IT Solutions Sdn. Bhd</div>
+                    </div>
+                    <div class="muted">October 2024 - February 2025</div>
+                </div>
+                <ul>
+                    <li>Helped to develop multiple WPF apps using C#</li>
+                    <li>Did debugging on the main applications surrounding the country's online public transportation system</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="meta">
+                    <div>
+                        <div class="role">English Moderator</div>
+                        <div class="company">Freelance</div>
+                    </div>
+                    <div class="muted">2023</div>
+                </div>
+                <ul>
+                    <li>Helped to moderate over several university events</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="meta">
+                    <div>
+                        <div class="role">Lead Developer</div>
+                        <div class="company">Freelance</div>
+                    </div>
+                    <div class="muted">2025 - Present</div>
+                </div>
+                <ul>
+                    <li>Became the head developer towards creating a smaller scale application similar to discord</li>
+                    <li>Managed a small team of developers to help create and maintain the project</li>
+                    <li>Spearheaded another project to create an AI Quiz Generator web application for students to use</li>
+                </ul>
+            </div>
+
+        </section>
+    </main>
+</div>
+</body>
+</html>

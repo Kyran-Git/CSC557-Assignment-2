@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Indivi2" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Light theme customizations -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+
+        <!-- Use the app's blue for toolbar backgrounds where applicable -->
+        <item name="android:statusBarColor">@color/primary_blue_dark</item>
+    </style>
+
+    <style name="Theme.Indivi2" parent="Base.Theme.Indivi2" />
+</resources>
